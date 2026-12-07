@@ -14,8 +14,8 @@
   --color-border: #d8e3e5;
   --color-white: #ffffff;
 
-  --font-sans: "Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-serif: Georgia, "Times New Roman", Times, serif;
 
   --radius: 14px;
   --shadow: 0 12px 40px -12px rgba(0, 91, 107, 0.12);
@@ -545,80 +545,18 @@ img {
   background-color: var(--color-surface);
 }
 
-.kontakt-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 3rem;
-}
-
-.kontakt-form {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
-
-.form-group {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-
-.form-group label {
-  font-size: 0.875rem;
-  font-weight: 500;
-  color: var(--color-text);
-}
-
-.form-group input,
-.form-group textarea {
-  width: 100%;
-  padding: 0.8rem 1rem;
-  font-family: inherit;
-  font-size: 0.95rem;
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius);
-  background-color: var(--color-bg);
-  color: var(--color-text);
-  transition: border-color var(--transition);
-}
-
-.form-group input:focus,
-.form-group textarea:focus {
-  outline: none;
-  border-color: var(--color-petrol-dark);
-}
-
 .kontakt-details {
   display: flex;
   flex-direction: column;
   gap: 1rem;
+  max-width: 400px;
+  margin: 0 auto;
 }
 
 .details-intro {
   font-size: 0.95rem;
   font-style: italic;
   color: var(--color-text-muted);
-}
-
-.detail-link {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  color: var(--color-petrol-dark);
-  font-weight: 500;
-  font-size: 1rem;
-}
-
-.detail-link:hover {
-  color: var(--color-raspberry);
-}
-
-.detail-address {
-  font-style: normal;
-  font-size: 0.95rem;
-  color: var(--color-text-muted);
-  padding-left: 1.5rem;
-  position: relative;
 }
 
 /* ---------- Foto-Platzhalter ---------- */
@@ -794,11 +732,6 @@ img {
   .ueber-grid {
     grid-template-columns: 1fr 1fr;
     align-items: center;
-  }
-
-  .kontakt-grid {
-    grid-template-columns: 1fr 320px;
-    align-items: start;
   }
 
   .footer-inner {

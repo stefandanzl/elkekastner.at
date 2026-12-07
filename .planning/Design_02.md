@@ -25,12 +25,15 @@ Elke Kastner
 
 Mein Name ist Elke Kastner und ich biete Supervision, Coaching und Phaemoberatung (Gewaltberatung) an. Bei Interesse freue ich mich über eine unverbindliche Kontaktaufnahme per Telefon oder per Mail.
 
+--> ÄNDERUNG: nur dieses eine Zitat verwenden
+
 > Menschen sind meist besser darin, ihre Probleme zu lösen, als sie denken.
 > – Steve de Shazer
 
 • 0650 9300471
-• Kontaktformular
-• E.Mailadresse
+• ~~Kontaktformular~~
+--> ÄNDERUNG: kein Kontaktformular!
+• E.Mailadresse: elkekastner@hotmail.com
 ÖVS + Logo (klar sichtbar bei Start der Homepage)
 
 - runden Kreis erstellen(Himbeere) und drinnen schreiben:
