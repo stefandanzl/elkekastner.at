@@ -282,7 +282,7 @@ img {
 
 /* ---------- Hero / Start ---------- */
 .hero {
-  padding: 5rem 0 7rem;
+  padding: 2rem 0 7rem;
 }
 
 .hero-inner {
@@ -519,7 +519,7 @@ img {
 }
 
 .kosten-table-wrap {
-  overflow-x: auto;
+  overflow-x: hidden;
 }
 
 .kosten-table {
@@ -639,7 +639,7 @@ img {
 /* ---------- Foto-Platzhalter ---------- */
 .photo-placeholder {
   position: relative;
-  width: 100%;
+  /* width: 100%; */
   aspect-ratio: 4 / 3;
   border-radius: var(--radius);
   background-color: var(--color-surface);
@@ -648,6 +648,8 @@ img {
   align-items: center;
   justify-content: center;
   overflow: hidden;
+  max-height: 40vh;
+  margin: 0 auto;
 }
 
 .photo-img {
