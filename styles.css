@@ -27,6 +27,8 @@
   --transition: 0.3s ease;
 
   --badge-size: 120px;
+
+  --photo-height: 60vh
 }
 
 /* ---------- Reset & base ---------- */
@@ -526,45 +528,41 @@ img {
   background-color: var(--color-surface);
 }
 
-.kosten-table-wrap {
-  overflow-x: hidden;
+.kosten-preise {
+  max-width: 400px;
+  margin: 0 auto;
 }
 
-.kosten-table {
-  width: 100%;
-  border-collapse: collapse;
-  background-color: var(--color-bg);
-  border-radius: var(--radius);
-  overflow: hidden;
-  border: 1px solid var(--color-border);
+.kosten-hinweis {
+  /* font-size: 1.125rem; */
+  font-style: normal;
+  color: var(--color-text);
+  /* margin-bottom: 2rem; */
+  text-align: center;
 }
 
-.kosten-table th,
-.kosten-table td {
-  padding: 1.25rem 1.5rem;
-  text-align: left;
+.kosten-position {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
   border-bottom: 1px solid var(--color-border);
 }
 
-.kosten-table th {
-  font-family: var(--font-serif);
-  font-weight: 600;
-  color: var(--color-petrol-dark);
-  background-color: var(--color-surface);
-}
-
-.kosten-table td {
-  color: var(--color-text);
-  word-break: keep-all;
-  white-space: nowrap;
-}
-
-.kosten-table tr:last-child td {
+.kosten-position:last-child {
   border-bottom: none;
 }
 
-.kosten-table tr:hover {
-  background-color: rgba(103, 190, 199, 0.06);
+.kosten-bezeichnung {
+  font-family: var(--font-serif);
+  /* font-weight: 600; */
+  color: var(--color-petrol-dark);
+}
+
+.kosten-betrag {
+  /* font-weight: 700; */
+  /* color: var(--color-raspberry-dark); */
 }
 
 /* ---------- Über mich ---------- */
@@ -651,7 +649,7 @@ img {
   display: block;
   width: auto;
   height: auto;
-  max-height: 50vh;
+  max-height: var(--photo-height);
 }
 
 .photo-label {
