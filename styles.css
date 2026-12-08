@@ -25,6 +25,8 @@
   --header-height: 72px;
 
   --transition: 0.3s ease;
+
+  --badge-size: 150px;
 }
 
 /* ---------- Reset & base ---------- */
@@ -78,7 +80,7 @@ img {
 .container {
   width: 100%;
   max-width: var(--max-width);
-  padding: 0 1.5rem;
+  padding: 0 2.5rem;
   margin: 0 auto;
 }
 
@@ -149,14 +151,27 @@ img {
   border-radius: 8px;
 }
 
+.header-logo {
+  height: var(--header-height)
+}
+
+.footer-logo {
+  height: 6rem;
+}
+
+.hero-logo {
+  height: var(--badge-size);
+  display: none;
+}
+
 .primary-nav {
   position: fixed;
   inset: 0;
-  background-color: var(--color-bg);
+  /* background-color: var(--color-bg); */
   padding: var(--header-height) 1.5rem 2rem;
   transform: translatex(100%);
   transition: transform var(--transition);
-  overflow-y: auto;
+  /* overflow-y: auto; */
 }
 
 .primary-nav.open {
@@ -168,6 +183,12 @@ img {
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
+  background: var(--color-surface);
+  /* background: var(--color-bg); */
+  padding: 85px;
+  border-bottom-left-radius: var(--radius);;
+  border-bottom-right-radius: var(--radius);;
+  border-bottom: var(--color-petrol-dark) 2px solid;
 }
 
 .nav-list a {
@@ -175,10 +196,17 @@ img {
   font-size: 1.125rem;
   font-weight: 500;
   color: var(--color-text);
+  word-break: keep-all;
+  white-space: nowrap;
 }
 
 .nav-list a:hover {
   color: var(--color-raspberry);
+}
+
+.nav-list a.active {
+  color: var(--color-raspberry);
+  font-weight: 600;
 }
 
 .nav-toggle {
@@ -271,13 +299,19 @@ img {
   gap: 2rem;
 }
 
+.hero-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
 .hero-badge {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  width: 150px;
-  height: 150px;
+  width: var(--badge-size);
+  height: var(--badge-size);
   background-color: var(--color-raspberry);
   color: #fff;
   border-radius: 50%;
@@ -287,7 +321,7 @@ img {
   text-align: center;
   line-height: 1.3;
   box-shadow: var(--shadow);
-  margin: 0 auto 2rem;
+  /* margin: 0 auto 2rem; */
 }
 
 .badge-start {
@@ -365,9 +399,12 @@ img {
   color: var(--color-raspberry);
 }
 
-.hero-image,
-.hero-ovs {
-  display: none;
+.contact-link svg,
+.detail-link svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin-right: 0.5rem;
 }
 
 /* ---------- Angebot ---------- */
@@ -580,6 +617,12 @@ img {
   color: var(--color-text-muted);
 }
 
+.detail-link {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
 /* ---------- Foto-Platzhalter ---------- */
 .photo-placeholder {
   position: relative;
@@ -658,7 +701,7 @@ img {
 }
 
 /* ---------- Responsive ---------- */
-@media (min-width: 640px) {
+@media (min-width: 1000px) {
   .nav-toggle {
     display: none;
   }
@@ -675,10 +718,18 @@ img {
   .nav-list {
     flex-direction: row;
     gap: 2rem;
+    background: unset;
+    padding: unset;
+    border-radius: unset;
+    border: unset;
   }
 
   .nav-list a {
     font-size: 0.95rem;
+  }
+
+  .container {
+    padding: 0 1.5rem;
   }
 
   .hero-inner {
@@ -709,7 +760,7 @@ img {
     align-items: center;
     justify-content: center;
     gap: 0.75rem;
-    padding: 0.75rem 1.25rem;
+    /* padding: 0.75rem 1.25rem; */
     border-radius: var(--radius);
     background-color: var(--color-bg);
     width: fit-content;
@@ -727,6 +778,10 @@ img {
     width: auto;
     display: block;
     border-radius: 6px;
+  }
+
+  .hero-logo {
+    display: block;
   }
 
   .angebot-grid {
@@ -763,6 +818,21 @@ img {
     flex-direction: row;
     justify-content: space-between;
     text-align: left;
+  }
+
+  .angebot-text {
+    border-right: 1px solid var(--color-border);
+    padding-right: 2.5rem;
+  }
+
+  .formate-image {
+    border-right: 1px solid var(--color-border);
+    padding-right: 2.5rem;
+  }
+
+  .ueber-image {
+    border-right: 1px solid var(--color-border);
+    padding-right: 2.5rem;
   }
 }
 
