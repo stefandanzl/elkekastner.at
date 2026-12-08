@@ -645,6 +645,8 @@ img {
 .photo-img {
   border-radius: var(--radius);
   display: block;
+  width: auto;
+  height: auto;
   max-height: 45vh;
 }
 
