@@ -152,15 +152,15 @@ img {
 }
 
 .header-logo {
-  height: var(--header-height)
+  max-height: var(--header-height)
 }
 
 .footer-logo {
-  height: 6rem;
+  max-height: 6rem;
 }
 
 .hero-logo {
-  height: var(--badge-size);
+  max-height: var(--badge-size);
   display: none;
 }
 
