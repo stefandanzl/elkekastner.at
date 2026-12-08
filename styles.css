@@ -534,10 +534,8 @@ img {
 }
 
 .kosten-hinweis {
-  /* font-size: 1.125rem; */
   font-style: normal;
   color: var(--color-text);
-  /* margin-bottom: 2rem; */
   text-align: center;
 }
 
@@ -556,14 +554,9 @@ img {
 
 .kosten-bezeichnung {
   font-family: var(--font-serif);
-  /* font-weight: 600; */
   color: var(--color-petrol-dark);
 }
 
-.kosten-betrag {
-  /* font-weight: 700; */
-  /* color: var(--color-raspberry-dark); */
-}
 
 /* ---------- Über mich ---------- */
 .ueber {
@@ -793,6 +786,14 @@ img {
   .formate-grid {
     grid-template-columns: 1fr 1fr;
     align-items: center;
+  }
+
+  .formate-image {
+    order: 1;
+  }
+
+  .formate-cards {
+    order: 2;
   }
 
   .format-card {
